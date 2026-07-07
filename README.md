@@ -1,7 +1,4 @@
 
-  # Untitled
-
-  This is a code bundle for Untitled. The original project is available at https://www.figma.com/design/x3Iv5OWChMWGxYAsZ2pQsl/Untitled.
 
   ## Running the code
 
